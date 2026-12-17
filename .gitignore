@@ -1,0 +1,27 @@
+# Личные данные и результаты прогонов никогда не попадают в репозиторий
+out/
+out-*/
+records/
+input/
+corrections.json
+decisions.json
+
+# Сборка и служебное
+phototriage
+iphone_bridge
+*.app/
+__pycache__/
+.DS_Store
+
+# База городов скачивается отдельно, копии снимков личные
+data/
+sorted/
+runs/
+models/
+bin/
+
+# Служебное
+.claude/
+*.part
+*.log
+*.zip
